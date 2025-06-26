@@ -1,5 +1,5 @@
 # Presentación
-- [ ] Implementar las funciones "Reales" para el servicio de Bulk (SU)
+- [x] Implementar las funciones "Reales" para el servicio de Bulk (SU)
 - [ ] Empaquetar el cliente de escritorio
 - [ ] Conectar con el servicio de autenticación
 - [ ] Implementar las solicitudes de imágenes
